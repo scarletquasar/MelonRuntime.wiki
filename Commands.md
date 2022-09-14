@@ -1,6 +1,4 @@
-In this section you can find a complete list of Melon CLI commands that can be used with `npx melon [command]`.
-
-<hr>
+Complete list of Melon CLI commands that can be used with `npx melon [command]`.
 
 | Command Name | Arguments | Description |
 | ------------ | --------- | ----------- |
