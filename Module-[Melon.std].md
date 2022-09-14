@@ -1,6 +1,6 @@
 `std` module reference for Melon.
 
-## shift() : void
+## shift(): void
 
 Creates a callback chain that will execute **one or more callbacks** based in a condition that is related to the initial specified value.
 
@@ -19,7 +19,7 @@ shift
 
 **Melon.std.melon** is a submodule containing useful properties and methods to manage Melon itself.
 
-### currentVersion : string
+### currentVersion: string
 
 `Melon.Version()` instance of the current Melon version.
 
@@ -35,7 +35,7 @@ console.log(thisVersion.toString());
 
 Contains utilities to manipulate and generate boolean values.
 
-### checkAll(lambda, boolArray) : boolean
+### checkAll(lambda, boolArray): boolean
 
 Check all the conditions using a lambda expression, if they're true, returns true, otherwise, returns false.
 
@@ -48,7 +48,7 @@ const condition = checkAll(x => x === true, [true, true, false]);
 console.log(condition); //false
 ```
 
-### checkOne(lambda, boolArray) : boolean
+### checkOne(lambda, boolArray): boolean
 
 Check one condition using a lambda expression, if it's true, returns true, otherwise, returns false.
 
