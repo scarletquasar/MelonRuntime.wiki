@@ -1,6 +1,6 @@
 `std` module reference for Melon.
 
-## shift (Method)
+## shift()
 
 Creates a callback chain that will execute **one or more callbacks** based in a condition that is related to the initial specified value.
 
