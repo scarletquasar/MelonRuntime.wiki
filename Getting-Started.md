@@ -63,6 +63,4 @@ After creating the project (running the command with success), the files will ap
 | `build` | `TypeScript only` Creates a production bundle |
 | `run` | `TypeScript only` Runs current bundle (needs `build` before) |
 
-Now, you are ready to make your first Melon applications. 
-
-[Back to top](./Index.md)
+Now, you are ready to make your first Melon application.
