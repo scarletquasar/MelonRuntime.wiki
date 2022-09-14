@@ -153,7 +153,7 @@ The version string of the current operating system.
 **Usage**
 
 ```ts
-Melon.std.system.osInformation.version; //string
+Melon.std.system.osInformation.version;
 ```
 
 #### servicePack: string
@@ -163,5 +163,47 @@ The service pack (only Windows) string of the current operating system.
 **Usage**
 
 ```ts
-Melon.std.system.osInformation.servicePack; //string
+Melon.std.system.osInformation.servicePack;
+```
+
+## environment
+
+### baseDirectory: string
+
+The base application directory path.
+
+**Usage**
+
+```ts
+Melon.std.environment.baseDirectory;
+```
+
+### getEnvironmentVariables(): Record<string, any>
+
+Returns the current environment variables.
+
+**Usage**
+
+```ts
+Melon.std.environment.getEnvironmentVariables();
+```
+
+### setEnvironmentVariable(key, value): void
+
+Set a custom environment variable.
+
+**Usage**
+
+```ts
+Melon.std.environment.setEnvironmentVariable("name", 1);
+```
+
+### clearLocalEnvironmentVariables(): void
+
+Clear all **custom** environment variables.
+
+**Usage**
+
+```ts
+Melon.std.environment.clearLocalEnvironmentVariables();
 ```
