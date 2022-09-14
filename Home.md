@@ -2,8 +2,6 @@ Welcome to **Melon** interactive documentation. In this page you will find refer
 
 This documentation covers the version `2.0.0`.
 
-<hr>
-
 ## 🔥 Getting Started
 
 Welcome to Melon! Melon is a .NET declarative JavaScript runtime that focuses on fast and reliable software development, always in a robust and scalable way. To get started, you will need to install [ASP.NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and [Node.js](https://nodejs.org/en/).
