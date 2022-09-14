@@ -1,9 +1,3 @@
-<div align="center">
-  <img align="center" width="225" src="https://i.imgur.com/guuToyf.png">
-</div>
-
-<hr>
-
 Welcome to **Melon** interactive documentation. In this page you will find references to the standard libraries, tutorials, articles and resources to make learning and using the runtime easier. 
 
 This documentation covers the version `2.0.0`.
