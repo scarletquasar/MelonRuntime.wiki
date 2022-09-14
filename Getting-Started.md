@@ -21,7 +21,7 @@ Welcome to Melon! Melon is a .NET declarative JavaScript runtime that focuses on
 > that is needed to install, make and execute projects. These requirements are needed to execute the runtime
 > in an easy way. You can also execute Melon runtime by compiling the source code.
 
-## Installation
+## ✨ Installation
 
 After having the basic requirements (in some cases, depending on your operational system, version and provider you may need to restart your device before starting), open your desired terminal and execute the following command:
 
@@ -36,7 +36,7 @@ After having the basic requirements (in some cases, depending on your operationa
 > the global (it means that you can use the package anywhere) `-g` flag and the force (it will overwrite any older version of 
 > `melon-runtime` and prevent caching issues) `-f` flag.
 
-## Creating a project
+## ✨ Creating a project
 
 Melon, by default, have two ways to create a new project: just navigate to the desired folder (our root), certify you have administrator rights (it may not be needed in the most of cases), open your desired terminal and execute the following command:
 
