@@ -14,3 +14,19 @@ shift
   .option(2 === 2, () => console.log(2))
   .option(3 === 3, () => console.log(3))
 ```
+
+## melon
+
+**Melon.std.melon** is a submodule containing useful properties and methods to manage Melon itself.
+
+### currentVersion
+
+`Melon.Version()` instance of the current Melon version.
+
+**Usage**
+
+```ts
+const thisVersion = Melon.std.melon.currentVersion;
+
+console.log(thisVersion.toString()); 
+```
