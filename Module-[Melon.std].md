@@ -1,6 +1,6 @@
 `std` module reference for Melon.
 
-## shift()
+## shift() : void
 
 Creates a callback chain that will execute **one or more callbacks** based in a condition that is related to the initial specified value.
 
@@ -19,7 +19,7 @@ shift
 
 **Melon.std.melon** is a submodule containing useful properties and methods to manage Melon itself.
 
-### currentVersion
+### currentVersion : string
 
 `Melon.Version()` instance of the current Melon version.
 
@@ -35,7 +35,7 @@ console.log(thisVersion.toString());
 
 Contains utilities to manipulate and generate boolean values.
 
-### checkAll()
+### checkAll(lambda, boolArray) : boolean
 
 Check all the conditions using a lambda expression, if they're true, returns true, otherwise, returns false.
 
@@ -48,7 +48,7 @@ const condition = checkAll(x => x === true, [true, true, false]);
 console.log(condition); //false
 ```
 
-### checkOne()
+### checkOne(lambda, boolArray) : boolean
 
 Check one condition using a lambda expression, if it's true, returns true, otherwise, returns false.
 
@@ -59,4 +59,40 @@ const { checkOne } = Melon.std.boolean;
 const condition = checkOne(x => x === true, [true, true, false]);
 
 console.log(condition); //true
+```
+
+## json
+
+### tryParse<TOutput>(string) : TOutput
+
+Tries to parse a JSON string, if it fails, returns an empty object. **Warning:** This is an experimental function.
+
+**Usage**
+
+```ts
+const { tryParse } = Melon.std.json;
+
+type MyType = {
+  a?: number,
+  b?: string
+}
+
+const myObject = tryParse<MyType>("{a: 1, b: 'hello!'}");
+```
+
+### tryStringify(anyObject): string
+
+Tries to stringify a variable, if it fails, returns an empty string. **Warning:** This is an experimental function.
+
+**Usage**
+
+```ts
+const { tryStringify } = Melon.std.json;
+
+const myObject = {
+  a: 1,
+  b: 'hello!'
+}
+
+const myString = tryStringify(myObject);
 ```
