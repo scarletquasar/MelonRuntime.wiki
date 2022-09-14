@@ -63,7 +63,7 @@ console.log(condition); //true
 
 ## json
 
-### tryParse<TOutput>(string) : TOutput
+### tryParse\<TOutput\>(string) : TOutput
 
 Tries to parse a JSON string, if it fails, returns an empty object. **Warning:** This is an experimental function.
 
