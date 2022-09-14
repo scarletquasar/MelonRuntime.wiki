@@ -207,3 +207,35 @@ Clear all **custom** environment variables.
 ```ts
 Melon.std.environment.clearLocalEnvironmentVariables();
 ```
+
+## process
+
+### argv: string[]
+
+The current passed command line arguments.
+
+**Usage**
+
+```ts
+Melon.std.process.argv;
+```
+
+### env
+
+The current passed environment variables.
+
+**Usage**
+
+```ts
+Melon.std.process.argv; //Record<string, any>
+```
+
+### exit(): void
+
+Finish the current Melon instance (process).
+
+**Usage**
+
+```ts
+Melon.std.process.exit();
+```
