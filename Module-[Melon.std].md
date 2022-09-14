@@ -124,3 +124,44 @@ const { setTimeout } = Melon.std.time;
 
 setTimeout(() => console.log("Hello world!"), 2000)
 ```
+
+## system
+
+### osInformation
+
+#### platform: Platform
+
+The current running OS platform.
+
+**Platforms**
+
+```ts
+Win32S = 0
+Win32Windows = 1
+Win32NT = 2
+WinCE = 3
+Unix = 4
+Xbox = 5
+MacOSX = 6
+Other = 7
+```
+
+#### version: string
+
+The version string of the current operating system.
+
+**Usage**
+
+```ts
+Melon.std.system.osInformation.version; //string
+```
+
+#### servicePack: string
+
+The service pack (only Windows) string of the current operating system.
+
+**Usage**
+
+```ts
+Melon.std.system.osInformation.servicePack; //string
+```
