@@ -96,3 +96,31 @@ const myObject = {
 
 const myString = tryStringify(myObject);
 ```
+
+## time
+
+Contains utilities related to time and timers in general.
+
+### setInterval(callback, milisseconds): void
+
+Repeatedly calls a function or executes a code snippet, with a fixed time delay (milisseconds) between each call.
+
+**Usage**
+
+```ts
+const { setInterval } = Melon.std.time;
+
+setInterval(() => console.log("Hello world!"), 2000)
+```
+
+### setTimeout(callback, milisseconds): void
+
+Sets a timer (milisseconds) which executes a function or specified piece of code once the timer expires.
+
+**Usage**
+
+```ts
+const { setTimeout } = Melon.std.time;
+
+setTimeout(() => console.log("Hello world!"), 2000)
+```
