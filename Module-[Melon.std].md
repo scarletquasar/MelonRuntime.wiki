@@ -30,3 +30,33 @@ const thisVersion = Melon.std.melon.currentVersion;
 
 console.log(thisVersion.toString()); 
 ```
+
+## boolean
+
+Contains utilities to manipulate and generate boolean values.
+
+### checkAll()
+
+Check all the conditions using a lambda expression, if they're true, returns true, otherwise, returns false.
+
+**Usage**
+
+```ts
+const { checkAll } = Melon.std.boolean;
+const condition = checkAll(x => x === true, [true, true, false]);
+
+console.log(condition); //false
+```
+
+### checkOne()
+
+Check one condition using a lambda expression, if it's true, returns true, otherwise, returns false.
+
+**Usage**
+
+```ts
+const { checkOne } = Melon.std.boolean;
+const condition = checkOne(x => x === true, [true, true, false]);
+
+console.log(condition); //true
+```
