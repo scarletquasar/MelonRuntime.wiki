@@ -1,6 +1,6 @@
 Welcome to **Melon** interactive documentation. In this page you will find references to the standard libraries, tutorials, articles and resources to make learning and using the runtime easier. 
 
-This documentation covers the version `2.0.0`. This wiki content is **in progress**.
+This documentation covers the version `2.0.1`. This wiki content is **in progress**.
 
 ## Getting Started
 
