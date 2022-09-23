@@ -35,7 +35,7 @@ const { loadAssembly } = Melon.dotnet;
 const assemblyName = loadAssembly("./MyAssembly.dll");
 ```
 
-## loadAssemblyAsync(path): Promise<string>
+## loadAssemblyAsync(path): Promise\<string\>
 
 Loads an external assembly asynchronously by passing the target path as argument and returns the assembly name (string). Note: can only load valid .NET assemblies (.dll files).
 
