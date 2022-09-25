@@ -6,13 +6,6 @@ This documentation covers the version `2.0.3`. This wiki content is **in progres
 
 Welcome to Melon! Melon is a .NET declarative JavaScript runtime that focuses on fast and reliable software development, always in a robust and scalable way. To get started, you will need to install [ASP.NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and [Node.js](https://nodejs.org/en/).
 
-> **Note**
-> (Why these requirements?)
-> 
-> `ASP.NET 6` is needed by Melon as core framework and `Node.js` is needed because it comes with `npm`, 
-> that is needed to install, make and execute projects. These requirements are needed to execute the runtime
-> in an easy way. You can also execute Melon runtime by compiling the source code.
-
 ## Installation
 
 After having the basic requirements (in some cases, depending on your operational system, version and provider you may need to restart your device before starting), open your desired terminal and execute the following command:
@@ -20,13 +13,6 @@ After having the basic requirements (in some cases, depending on your operationa
 ```bash
 > npm install melon-runtime -g -f
 ```
-
-> **Note**
-> (Why this command?) 
->
-> The installation command is basic: you will be calling `npm`, setting the name of desired package as `melon-runtime` and passing 
-> the global (it means that you can use the package anywhere) `-g` flag and the force (it will overwrite any older version of 
-> `melon-runtime` and prevent caching issues) `-f` flag.
 
 ## Creating a project
 
