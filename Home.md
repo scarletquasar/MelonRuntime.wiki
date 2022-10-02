@@ -1,6 +1,4 @@
-Welcome to **Melon** interactive documentation. In this page you will find references to the standard libraries, tutorials, articles and resources to make learning and using the runtime easier. 
-
-This documentation covers the version `2.2.0`. This wiki content is **in progress**.
+Welcome to **Melon** documentation. This covers the version `2.2.0`. This wiki content is **in progress**.
 
 ## Getting Started
 
@@ -12,6 +10,14 @@ After having the basic requirements (in some cases, depending on your operationa
 
 ```bash
 > npm install melon-runtime -g -f
+```
+
+## Running on terminal
+
+To run Melon on terminal, like Node, just use the following command without arguments:
+
+```bash
+> npx melon
 ```
 
 ## Creating a project
