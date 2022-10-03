@@ -1,4 +1,4 @@
-Welcome to **Melon** documentation. This covers the version `2.2.0`. This wiki content is **in progress**.
+Welcome to **Melon** documentation. This covers the version `2.2.1`. This wiki content is **in progress**.
 
 ## Getting Started
 
