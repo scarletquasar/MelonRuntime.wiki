@@ -16,7 +16,7 @@ Current version: [v2.2.1](https://github.com/MelonRuntime/Melon/releases/tag/v2.
 
 **Via NPM**
 
-```bash
+```ts
 npm install melon-runtime -g -f
 ```
 
