@@ -4,6 +4,12 @@
 
 Creates a callback chain that will execute **one or more callbacks** based in a condition that is related to the initial specified value.
 
+**Parameters**
+
+- condition `bool`: boolean or expression that results in a boolean
+- callback `Function`: function to be executed if the option is true
+- finishOnTrue? `bool?`: boolean telling if the execution will stop after the first true
+
 **Usage**
 
 ```ts
@@ -35,9 +41,14 @@ console.log(thisVersion.toString());
 
 Contains utilities to manipulate and generate boolean values.
 
-### checkAll(lambda, boolArray): boolean
+### checkAll(method, values): boolean
 
 Check all the conditions using a lambda expression, if they're true, returns true, otherwise, returns false.
+
+**Parameters**
+
+- method `Function`: function that will be executed to get the condition
+- values `Array<T>`: elements to be tested with method
 
 **Usage**
 
@@ -48,9 +59,14 @@ const condition = checkAll(x => x === true, [true, true, false]);
 console.log(condition); //false
 ```
 
-### checkOne(lambda, boolArray): boolean
+### checkOne(method, values): boolean
 
 Check one condition using a lambda expression, if it's true, returns true, otherwise, returns false.
+
+**Parameters**
+
+- method `Function`: function that will be executed to get the condition
+- values `Array<T>`: elements to be tested with method
 
 **Usage**
 
@@ -66,6 +82,10 @@ console.log(condition); //true
 ### tryParse\<TOutput\>(string) : TOutput
 
 Tries to parse a JSON string, if it fails, returns an empty object. **Warning:** This is an experimental function.
+
+**Parameters**
+
+- json `string`: JSON string that will be parsed
 
 **Usage**
 
@@ -83,6 +103,10 @@ const myObject = tryParse<MyType>("{a: 1, b: 'hello!'}");
 ### tryStringify(anyObject): string
 
 Tries to stringify a variable, if it fails, returns an empty string. **Warning:** This is an experimental function.
+
+**Parameters**
+
+- object `any`: object that will be stringified
 
 **Usage**
 
@@ -105,6 +129,11 @@ Contains utilities related to time and timers in general.
 
 Repeatedly calls a function or executes a code snippet, with a fixed time delay (milisseconds) between each call.
 
+**Parameters**
+
+- callback `Function`: function that will be executed each time
+- delay `number`: loop timer in milisseconds
+
 **Usage**
 
 ```ts
@@ -116,6 +145,11 @@ setInterval(() => console.log("Hello world!"), 2000)
 ### setTimeout(callback, milisseconds): void
 
 Sets a timer (milisseconds) which executes a function or specified piece of code once the timer expires.
+
+**Parameters**
+
+- callback `Function`: function that will be executed
+- delay `number`: timer in milisseconds
 
 **Usage**
 
