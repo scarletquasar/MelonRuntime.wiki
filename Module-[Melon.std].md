@@ -1,6 +1,6 @@
 `std` module reference for Melon.
 
-## shift(): void
+## 🔩 shift(): void
 
 Creates a callback chain that will execute **one or more callbacks** based in a condition that is related to the initial specified value.
 
@@ -21,11 +21,11 @@ shift
   .option(3 === 3, () => console.log(3))
 ```
 
-## melon
+## 📚 melon
 
 **Melon.std.melon** is a submodule containing useful properties and methods to manage Melon itself.
 
-### currentVersion: string
+### 📃 currentVersion: string
 
 `Melon.Version()` instance of the current Melon version.
 
@@ -37,11 +37,11 @@ const thisVersion = Melon.std.melon.currentVersion;
 console.log(thisVersion.toString()); 
 ```
 
-## boolean
+## 📚 boolean
 
 Contains utilities to manipulate and generate boolean values.
 
-### checkAll(method, values): boolean
+### 🔩 checkAll(method, values): boolean
 
 Check all the conditions using a lambda expression, if they're true, returns true, otherwise, returns false.
 
@@ -59,7 +59,7 @@ const condition = checkAll(x => x === true, [true, true, false]);
 console.log(condition); //false
 ```
 
-### checkOne(method, values): boolean
+### 🔩 checkOne(method, values): boolean
 
 Check one condition using a lambda expression, if it's true, returns true, otherwise, returns false.
 
@@ -77,9 +77,9 @@ const condition = checkOne(x => x === true, [true, true, false]);
 console.log(condition); //true
 ```
 
-## json
+## 📚 json
 
-### tryParse\<TOutput\>(string) : TOutput
+### 🔩 tryParse\<TOutput\>(string) : TOutput
 
 Tries to parse a JSON string, if it fails, returns an empty object. **Warning:** This is an experimental function.
 
@@ -100,7 +100,7 @@ type MyType = {
 const myObject = tryParse<MyType>("{a: 1, b: 'hello!'}");
 ```
 
-### tryStringify(anyObject): string
+### 🔩 tryStringify(anyObject): string
 
 Tries to stringify a variable, if it fails, returns an empty string. **Warning:** This is an experimental function.
 
@@ -121,11 +121,11 @@ const myObject = {
 const myString = tryStringify(myObject);
 ```
 
-## time
+## 📚 time
 
 Contains utilities related to time and timers in general.
 
-### setInterval(callback, milisseconds): void
+### 🔩 setInterval(callback, milisseconds): void
 
 Repeatedly calls a function or executes a code snippet, with a fixed time delay (milisseconds) between each call.
 
@@ -142,7 +142,7 @@ const { setInterval } = Melon.std.time;
 setInterval(() => console.log("Hello world!"), 2000)
 ```
 
-### setTimeout(callback, milisseconds): void
+### 🔩 setTimeout(callback, milisseconds): void
 
 Sets a timer (milisseconds) which executes a function or specified piece of code once the timer expires.
 
@@ -159,11 +159,11 @@ const { setTimeout } = Melon.std.time;
 setTimeout(() => console.log("Hello world!"), 2000)
 ```
 
-## system
+## 📚 system
 
-### osInformation
+### 📃 osInformation
 
-#### platform: Platform
+#### 📃 platform: Platform
 
 The current running OS platform.
 
@@ -180,7 +180,7 @@ MacOSX = 6
 Other = 7
 ```
 
-#### version: string
+#### 📃 version: string
 
 The version string of the current operating system.
 
@@ -190,7 +190,7 @@ The version string of the current operating system.
 Melon.std.system.osInformation.version;
 ```
 
-#### servicePack: string
+#### 📃 servicePack: string
 
 The service pack (only Windows) string of the current operating system.
 
