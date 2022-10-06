@@ -1,6 +1,6 @@
 `dotnet` module reference for Melon.
 
-## getStaticMethod\<TReturn>(fetchExpression): (...args) => TReturn
+## 🔩 getStaticMethod\<TReturn>(fetchExpression): (...args) => TReturn
 
 Returns a static .NET method using an expression with the template: `[Namespace:Type:Method]`. Can be used to call any static method that is currently loaded by the internal program, including ALL built-in ones (from the framework) and/or related to [CLI.NET](https://github.com/victoriaquasar/Cli.NET).
 
@@ -13,7 +13,7 @@ const writeLine = getStaticMethod<void>("System:Console:WriteLine");
 writeLine("Hello World!"); //Hello World!
 ```
 
-## getStaticProperty\<TProperty> (fetchExpression): TProperty
+## 🔩 getStaticProperty\<TProperty> (fetchExpression): TProperty
 
 Returns a static .NET property using an expression with the template: `[Namespace:Type:Property]`. Can be used to call any static property that is currently loaded by the internal program.
 
@@ -24,7 +24,7 @@ const { getStaticProperty } = Melon.dotnet;
 const title = getStaticProperty<string>("System:Console:Title");
 ```
 
-## loadAssembly(path): string
+## 🔩 loadAssembly(path): string
 
 Loads an external assembly by passing the target path as argument and returns the assembly name (string). Note: can only load valid .NET assemblies (.dll files).
 
@@ -35,7 +35,7 @@ const { loadAssembly } = Melon.dotnet;
 const assemblyName = loadAssembly("./MyAssembly.dll");
 ```
 
-## loadAssemblyAsync(path): Promise\<string\>
+## 🔩 loadAssemblyAsync(path): Promise\<string\>
 
 Loads an external assembly asynchronously by passing the target path as argument and returns the assembly name (string). Note: can only load valid .NET assemblies (.dll files).
 
@@ -46,7 +46,7 @@ const { loadAssemblyAsync } = Melon.dotnet;
 const assemblyName = await loadAssemblyAsync("./MyAssembly.dll");
 ```
 
-## removeAssembly(name): void
+## 🔩 removeAssembly(name): void
 
 Removes an loaded assembly by name.
 
