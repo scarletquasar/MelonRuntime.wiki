@@ -1,50 +1,52 @@
-Welcome to **Melon** documentation. This covers the version `2.2.1`. This wiki content is **in progress**.
+<br>
+<div align="center">
 
-## Getting Started
+![Sem título](https://user-images.githubusercontent.com/70824102/194434759-646fee98-239a-4bd7-ab07-4f2f7c75f03f.png)
 
-Welcome to Melon! Melon is a .NET declarative JavaScript runtime that focuses on fast and reliable software development, always in a robust and scalable way. To get started, you will need to install [ASP.NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and [Node.js](https://nodejs.org/en/).
+Current version: [v2.2.1](https://github.com/MelonRuntime/Melon/releases/tag/v2.2.1)
 
-## Installation
+## </div>
 
-After having the basic requirements (in some cases, depending on your operational system, version and provider you may need to restart your device before starting), open your desired terminal and execute the following command:
+## 🗂 Installation
+
+**Requirements**
+
+- ASP.NET 6 or **compatible higher**. Check the [official site](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
+- Node.js 16.17.0 or **compatible higher**. Check the [official site](https://nodejs.org/en/).
+
+**Via NPM**
 
 ```bash
 > npm install melon-runtime -g -f
 ```
 
-## Running on terminal
+## 💻 Commands
 
-To run Melon on terminal, like Node, just use the following command without arguments:
-
-```bash
-> npx melon
+**Creating a new project**
+```ts
+npx melon new [javascript or typescript]
 ```
 
-## Creating a project
-
-Melon, by default, have two ways to create a new project: just navigate to the desired folder (our root), certify you have administrator rights (it may not be needed in the most of cases), open your desired terminal and execute the following command:
-
-```bash
-> npx melon new [javascript|typescript]
+**Loading a bundle\***
+```ts
+npx melon load [path]
 ```
 
-> **Info**
-> 
-> You may specify only one of the two options: `javascript` or `typescript`, a template project will be created fastly
-> after running the command with the specified target development environment.
+> A bundle is the build output of a Melon project or a standalone JavaScript file. Currently Melon doesn't support module loading.
 
-| Option name | Description |
-| ------------ | ----------- |
-| `javascript` | Creates a basic, clean JavaScript project to be executed in Melon |
-| `typescript` | Creates a basic, pre-configured JavaScript project to be executed in Melon |
+## 🔰 Project Commands
 
-After creating the project (running the command with success), the files will appear in your root folder and you will can execute your project in `development` or `production` mode. The table below lists the template built-in commands that you can call to debug, build and run the project:
+**Run a project in development mode**
+```ts
+npm run dev
+```
 
-| Command name | Description |
-| ------------ | ----------- |
-| `go` | `JavaScript only` Runs the project |
-| `dev` | `TypeScript only` Runs the project in development mode |
-| `build` | `TypeScript only` Creates a production bundle |
-| `run` | `TypeScript only` Runs current bundle (needs `build` before) |
+**Build a project to production**
+```ts
+npm run build
+```
 
-Now, you are ready to make your first Melon application.
+**Execute a project build output**
+```ts
+npm run go
+```
