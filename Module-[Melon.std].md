@@ -200,9 +200,9 @@ The service pack (only Windows) string of the current operating system.
 Melon.std.system.osInformation.servicePack;
 ```
 
-## environment
+## 📚 environment
 
-### baseDirectory: string
+### 📃 baseDirectory: string
 
 The base application directory path.
 
@@ -212,7 +212,7 @@ The base application directory path.
 Melon.std.environment.baseDirectory;
 ```
 
-### getEnvironmentVariables(): Record<string, any>
+### 🔩 getEnvironmentVariables(): Record<string, any>
 
 Returns the current environment variables.
 
@@ -222,7 +222,7 @@ Returns the current environment variables.
 Melon.std.environment.getEnvironmentVariables();
 ```
 
-### setEnvironmentVariable(key, value): void
+### 🔩 setEnvironmentVariable(key, value): void
 
 Set a custom environment variable.
 
@@ -232,7 +232,7 @@ Set a custom environment variable.
 Melon.std.environment.setEnvironmentVariable("name", 1);
 ```
 
-### clearLocalEnvironmentVariables(): void
+### 🔩 clearLocalEnvironmentVariables(): void
 
 Clear all **custom** environment variables.
 
@@ -242,9 +242,9 @@ Clear all **custom** environment variables.
 Melon.std.environment.clearLocalEnvironmentVariables();
 ```
 
-## process
+## 📚 process
 
-### argv: string[]
+### 📃 argv: string[]
 
 The current passed command line arguments.
 
@@ -254,7 +254,7 @@ The current passed command line arguments.
 Melon.std.process.argv;
 ```
 
-### env
+### 📃 env
 
 The current passed environment variables.
 
@@ -264,7 +264,7 @@ The current passed environment variables.
 Melon.std.process.argv; //Record<string, any>
 ```
 
-### exit(): void
+### 🔩 exit(): void
 
 Finish the current Melon instance (process).
 
