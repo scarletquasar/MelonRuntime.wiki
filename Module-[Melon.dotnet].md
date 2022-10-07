@@ -21,6 +21,10 @@ writeLine("Hello World!"); //Hello World!
 
 Returns a static .NET property using an expression with the template: `[Namespace:Type:Property]`. Can be used to call any static property that is currently loaded by the internal program.
 
+**Parameters**
+
+- fetchExpression `string`: `[Namespace:Type:Property]` to select a .NET static property
+
 **Usage**
 
 ```ts
@@ -29,6 +33,10 @@ const title = getStaticProperty<string>("System:Console:Title");
 ```
 
 ## 🔩 loadAssembly(path): string
+
+**Parameters**
+
+- assemblyPath `string`: the assembly path
 
 Loads an external assembly by passing the target path as argument and returns the assembly name (string). Note: can only load valid .NET assemblies (.dll files).
 
@@ -41,6 +49,10 @@ const assemblyName = loadAssembly("./MyAssembly.dll");
 
 ## 🔩 loadAssemblyAsync(path): Promise\<string\>
 
+**Parameters**
+
+- assemblyPath `string`: the assembly path
+
 Loads an external assembly asynchronously by passing the target path as argument and returns the assembly name (string). Note: can only load valid .NET assemblies (.dll files).
 
 **Usage**
@@ -51,6 +63,10 @@ const assemblyName = await loadAssemblyAsync("./MyAssembly.dll");
 ```
 
 ## 🔩 removeAssembly(name): void
+
+**Parameters**
+
+- assemblyName `string`: the assembly name
 
 Removes an loaded assembly by name.
 
