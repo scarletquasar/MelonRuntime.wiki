@@ -107,6 +107,14 @@ const myTask = new Task(() => 1);
 
 const result = await myTask.resolve();
 ```
+```ts
+//Sync Version
+const { Task } = Melon.dotnet.threading;
+const myTask = new Task(() => 1);
+myTask.start();
+
+const result = myTask.result;
+```
 
 **Class**
 
@@ -119,15 +127,6 @@ const result = await myTask.resolve();
 - wait `Function[void, void]`: Waits for the task execution
 - async resolve `Function[void, Promise<any T>]`: Returns an async promise to resolve the task
 - unsafeGetInteropTask `Function[void, any]`: Returns the direct Task interop
-
-```ts
-//Sync Version
-const { Task } = Melon.dotnet.threading;
-const myTask = new Task(() => 1);
-myTask.start();
-
-const result = myTask.result;
-```
 
 ### 📦 Thread(action)
 
