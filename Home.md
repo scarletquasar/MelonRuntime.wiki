@@ -32,7 +32,7 @@ npx melon new [javascript or typescript]
 npx melon load [path]
 ```
 
-> \* = A bundle is the build output of a Melon project or a standalone JavaScript file. Melon doesn't support module loading.
+> \* = Bundle is the build output of a Melon project or a standalone JavaScript file. Melon doesn't support module loading.
 
 ## 🔰 Project Commands
 
