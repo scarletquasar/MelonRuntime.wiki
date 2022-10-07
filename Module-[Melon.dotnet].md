@@ -4,6 +4,10 @@
 
 Returns a static .NET method using an expression with the template: `[Namespace:Type:Method]`. Can be used to call any static method that is currently loaded by the internal program, including ALL built-in ones (from the framework) and/or related to [CLI.NET](https://github.com/victoriaquasar/Cli.NET).
 
+**Parameters**
+
+- fetchExpression `string`: `[Namespace:Type:Method]` to select a .NET static method
+
 **Usage**
 
 ```ts
