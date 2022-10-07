@@ -98,8 +98,6 @@ Task is a class that represents an internal .NET async Task.
 
 - action `Function`: the function to be executed in the task
 
-Removes an loaded assembly by name.
-
 **Usage**
 
 ```ts
@@ -118,4 +116,29 @@ myTask.start();
 const result = myTask.result;
 ```
 
+### 📦 Thread(action)
+
+Thread is a class that represents an internal .NET thread.
+
+**Parameters**
+
+- action `Function`: the function to be executed in the task
+
+**Usage**
+
+```ts
+const { Thread } = Melon.dotnet.threading;
+const { fs } = Melon;
+
+const workerThread = new Thread(() => {
+  fs.writeText("./hello.txt", "Hello world");
+  const content = fs.readText("./hello.txt");
+
+  console.log(content);
+});
+
+workerThread.start();
+
+//"Hello world"
+```
 
