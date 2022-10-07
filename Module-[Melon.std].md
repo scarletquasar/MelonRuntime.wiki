@@ -226,6 +226,11 @@ Melon.std.environment.getEnvironmentVariables();
 
 Set a custom environment variable.
 
+**Parameters**
+
+- key `string`: the environment variable key
+- value `any`: the environment variable value
+
 **Usage**
 
 ```ts
