@@ -1,4 +1,4 @@
-Several useful and reliable libraries present in NPM may have full or partial compatibility with Melon, below is a list of 
+Several useful and reliable libraries present in `npm` may have full or partial compatibility with Melon, below is a list of 
 libraries whose compatibility has been confirmed at some level:
 
 ## 📄 Data/Utility
