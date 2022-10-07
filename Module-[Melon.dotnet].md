@@ -76,3 +76,46 @@ Removes an loaded assembly by name.
 const { removeAssembly } = Melon.dotnet;
 removeAssembly("MyAssembly");
 ```
+
+## 🔩 getLoadedAssemblies(): string
+
+Returns the loadeda assemblies in the program.
+
+**Usage**
+
+```ts
+const { getLoadedAssemblies } = Melon.dotnet;
+const loadedAssemblies = getLoadedAssemblies();
+```
+
+## 📚 threading
+
+### 📦 Task(action)
+
+Task is a class that represents an internal .NET async Task.
+
+**Parameters**
+
+- action `Function`: the function to be executed in the task
+
+Removes an loaded assembly by name.
+
+**Usage**
+
+```ts
+//Async Version
+const { Task } = Melon.dotnet.threading;
+const myTask = new Task(() => 1);
+
+const result = await myTask.resolve();
+```
+```ts
+//Sync Version
+const { Task } = Melon.dotnet.threading;
+const myTask = new Task(() => 1);
+myTask.start();
+
+const result = myTask.result;
+```
+
+
