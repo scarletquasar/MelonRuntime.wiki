@@ -142,3 +142,26 @@ workerThread.start();
 //"Hello world"
 ```
 
+## 📦 Realm(name?)
+
+A Realm is a container used to create and manipulate .NET instances directly.
+
+**Parameters**
+
+- name? `string?`: an optional name to the realm. 
+
+**Usage**
+
+```ts
+const { Realm } = Melon.dotnet;
+
+const realm = new Realm();
+realm.setInstance("randomInstance", "System:Random");
+const randomInstance = realm.get("randomInstance");
+
+console.log(randomInstance.next());
+
+//1144300903
+```
+
+
