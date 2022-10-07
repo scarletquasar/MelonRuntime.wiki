@@ -107,6 +107,19 @@ const myTask = new Task(() => 1);
 
 const result = await myTask.resolve();
 ```
+
+**Class**
+
+- isCanceled `boolean`: Checks if the task is cancelled
+- isCompleted `boolean` Checks if the task is completed
+- isCompletedSuccessfully `boolean`: Checks if the task is completed successfully
+- isFaulted `booolean`: Checks if the task is faulted
+- result `any T`: Waits and gets the task result
+- start `Function[void, void]`: Starts the task execution
+- wait `Function[void, void]`: Waits for the task execution
+- async resolve `Function[void, Promise<any T>]`: Returns an async promise to resolve the task
+- unsafeGetInteropTask `Function[void, any]`: Returns the direct Task interop
+
 ```ts
 //Sync Version
 const { Task } = Melon.dotnet.threading;
