@@ -154,6 +154,20 @@ workerThread.start();
 //"Hello world"
 ```
 
+**Class**
+
+- start `Function[void, void]`: Starts the thread execution
+- unsafeStart `Function[void, void]`: Starts the thread execution with [extra](https://learn.microsoft.com/en-us/dotnet/api/system.threading.thread.unsafestart?view=net-6.0) - unsafe - functions
+- join `Function[void, void]`: Waits for the thread execution
+- abort `Function[void void]`: Aborts the thread execution
+- suspend `Function[void void]`: Suspends the thread execution
+- resume `Function[void void]`: Resume the thread execution
+- yield `Function[void void]`: Yields the thread execution
+- memoryBarrier `Function[void void]`: Executes a Thread [memory barrier](https://learn.microsoft.com/en-us/dotnet/api/system.threading.thread.memorybarrier?view=net-6.0) (memory synchronization)
+- beginCriticalRegion `Function[void void]`: Begins a thread critical region
+- endCriticalRegion `Function[void void]`: Ends a thread critical region
+- unsafeGetInteropThread `Function[void, any]`: Returns the direct Thread interop
+
 ## 📦 Realm(name?)
 
 A Realm is a container used to create and manipulate .NET instances directly.
