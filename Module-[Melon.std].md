@@ -25,9 +25,9 @@ shift
 
 **Melon.std.melon** is a submodule containing useful properties and methods to manage Melon itself.
 
-### 📃 currentVersion: string
+### 📃 currentVersion: [Version](https://github.com/MelonRuntime/Melon/wiki/Module-%5BMelon%5D#-versionmajor-minor-patch)
 
-`Melon.Version()` instance of the current Melon version.
+[`Melon.Version()`](https://github.com/MelonRuntime/Melon/wiki/Module-%5BMelon%5D#-versionmajor-minor-patch) instance of the current Melon version.
 
 **Usage**
 
