@@ -2,6 +2,8 @@
 
 ## 🔩 app(options?): HttpApplication
 
+Factory to create a new [HttpApplication](#-httpapplication) instance, allowing to make a Http server. 
+
 **Parameters**
 
 - options? `Object?`: Options object to the http application setup
@@ -19,3 +21,7 @@ const app = http.app();
 app.get("/", () => "Hello world!");
 app.run();
 ```
+
+## 🧰 HttpApplication
+
+Internal class to make a Http server.
