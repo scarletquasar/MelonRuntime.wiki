@@ -53,10 +53,5 @@ npm run go
 
 ## 🔎 Subtitles
 
-| Icon | Meaning |
-| ---- | ------- |
-| 📚 | Submodule |
-| 📃 | Property |
-| 🔩 | Method |
-| 📦 | Class |
-| 🧰 | Class (internal, not instantiable) |
+| 📚 Submodule | 📃 Property | 📦  Class | 🧰  Class (internal, not instantiable) |
+| ------------ | ------- | ------- | ------- |
