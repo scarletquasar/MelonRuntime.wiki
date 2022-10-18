@@ -50,3 +50,13 @@ npm run build
 ```ts
 npm run go
 ```
+
+## 🔎 Subtitles
+
+| Icon | Meaning |
+| ---- | ------- |
+| 📚 | Submodule |
+| 📃 | Property |
+| 🔩 | Method |
+| 📦 | Class |
+| 🧰 | Class (internal, not instantiable) |
