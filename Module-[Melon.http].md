@@ -25,3 +25,19 @@ app.run();
 ## 🧰 HttpApplication
 
 Internal class to make a Http server.
+
+**Class**
+
+- name `string`: The application name. Is used internally for reference.
+- host `string`: The application hostname.
+- port `number`: The application port number.
+- enableHttps `boolean`: Is the https protocol enabled in the server?
+- getEndpoints: `Function[HttpEndpoint[]]`: Returns all the server registered endpoints.
+- get: `Function[string, Function/Promise, void]`: Register a get route to the application.
+- post: `Function[string, Function/Promise, void]`: Register a post route to the application.
+- delete: `Function[string, Function/Promise, void]`: Register a delete route to the application.
+- put: `Function[string, Function/Promise, void]`: Register a put route to the application.
+- patch: `Function[string, Function/Promise, void]`: Register a patch route to the application.
+- head: `Function[string, Function/Promise, void]`: Register a head route to the application.
+- options : `Function[string, Function/Promise, void]`: Register a options route to the application.
+
