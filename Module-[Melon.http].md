@@ -39,5 +39,7 @@ Internal class to make a Http server.
 - put: `Function[string, Function/Promise, void]`: Register a put route to the application.
 - patch: `Function[string, Function/Promise, void]`: Register a patch route to the application.
 - head: `Function[string, Function/Promise, void]`: Register a head route to the application.
-- options : `Function[string, Function/Promise, void]`: Register a options route to the application.
+- options `Function[string, Function/Promise, void]`: Register a options route to the application.
+- listen `Function[number, string?, void]`: Listens to a new port and optional custom hostname.
+- run `Function[void]`: Executes the mounted application.
 
