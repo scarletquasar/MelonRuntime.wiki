@@ -1,6 +1,6 @@
 `http` module reference for Melon.
 
-## 🔩 app(options?): HttpApplication
+## 🔩 app(options?): [HttpApplication](#-httpapplication)
 
 Factory to create a new [HttpApplication](#-httpapplication) instance, allowing to make a Http server. 
 
@@ -43,3 +43,20 @@ Internal class to make a Http server.
 - listen `Function[number, string?, void]`: Listens to a new port and optional custom hostname.
 - run `Function[void]`: Executes the mounted application.
 
+## 🔩 request(target, method?, body?, headers?): HttpResponse
+
+Requests a resource from an external target.
+
+**Parameters**
+
+- target `string`: The external target
+- method? `string?`: The desired http method
+- body? `Record<string, any>?`: The body payload to be sent in the request 
+- headers? `Record<string, any>?`: The headers payload to be sent in the request 
+
+**Usage**
+
+```ts
+const { request } = Melon.http;
+const result = request("https://my-target.com/users");
+```
