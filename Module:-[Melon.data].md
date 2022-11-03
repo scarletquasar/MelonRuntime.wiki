@@ -2,6 +2,8 @@
 
 ## 📦 PgDocumentClient(options)
 
+### Parameters
+
 - options `Object`: database connection options
   - host `string`
   - port `number`
