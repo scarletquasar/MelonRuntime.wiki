@@ -3,7 +3,7 @@
 
 ![Sem título](https://user-images.githubusercontent.com/70824102/194434759-646fee98-239a-4bd7-ab07-4f2f7c75f03f.png)
 
-Current version: [v2.4.3](https://github.com/MelonRuntime/Melon/releases/tag/v2.4.3)
+Current version: [v2.4.5](https://github.com/MelonRuntime/Melon/releases/tag/v2.4.5)
 
 </div>
 
@@ -57,6 +57,8 @@ npm run build
 ```ts
 npm run go
 ```
+
+> **.env files will be automatically loaded in a Melon project**
 
 ## 🔎 Subtitles
 
