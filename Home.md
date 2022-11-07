@@ -58,7 +58,7 @@ npm run build
 npm run go
 ```
 
-## ⚙ .env files
+## ⚙ Using .env files
 
 > **.env files will be automatically loaded in a Melon project. This is an experimental feature.**
 
