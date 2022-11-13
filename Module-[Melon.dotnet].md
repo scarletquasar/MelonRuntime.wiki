@@ -1,5 +1,24 @@
 `dotnet` module reference for Melon.
 
+## 🔩 getFactories(namespace): any[]
+
+Returns a list of factories equivalent to the respective namespace.
+
+**Parameters**
+
+- namespace `string`: The target namespace
+
+**Usage**
+
+```ts
+const { getFactories } = Melon.dotnet;
+const system = getFactories("System");
+const random = system.random.new();
+
+console.log(random.next());
+```
+
+
 ## 🔩 getStaticMethod\<TReturn>(fetchExpression): (...args) => TReturn
 
 Returns a static .NET method using an expression with the template: `[Namespace:Type:Method]`. Can be used to call any static method that is currently loaded by the internal program, including ALL built-in ones (from the framework) and/or related to [CLI.NET](https://github.com/victoriaquasar/Cli.NET).
