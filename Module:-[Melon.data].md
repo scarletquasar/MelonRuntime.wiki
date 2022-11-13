@@ -34,4 +34,5 @@ const client = new PgDocumentClient(options);
 - addDocumentAsync `Function[string, string, Promise<void>]<TDocument>` Creates a new document in the target dictionary
 - updateDocumentAsync `Function[string, string, Promise<void>]<TDocument>`: Updates an existing document in the target dictionary
 - getDocumentAsync `Function[string, string, Promise<TDocument>]<TDocument>`: Gets an existing document in the target dictionary
+- getAllDocuments `Function[string, Function?, Promise<TDocument[]>]<TDocument>`: Gets all the dictionary documents with an optional filter
 - deleteDocumentAsync `Function[string, string, Promise<void>]`: Deletes an existing document in the target dictionary
