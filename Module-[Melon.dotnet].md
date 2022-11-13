@@ -18,7 +18,6 @@ const random = system.random.new();
 console.log(random.next());
 ```
 
-
 ## 🔩 getStaticMethod\<TReturn>(fetchExpression): (...args) => TReturn
 
 Returns a static .NET method using an expression with the template: `[Namespace:Type:Method]`. Can be used to call any static method that is currently loaded by the internal program, including ALL built-in ones (from the framework) and/or related to [CLI.NET](https://github.com/victoriaquasar/Cli.NET).
@@ -105,6 +104,24 @@ Returns the loadeda assemblies in the program.
 ```ts
 const { getLoadedAssemblies } = Melon.dotnet;
 const loadedAssemblies = getLoadedAssemblies();
+```
+
+## 🔩 createList(array): Dotnet[List<object>]
+
+Returns a dotnet list made of the current target array.
+
+**Parameters**
+
+- array `any[]`: The target array
+
+**Usage**
+
+```ts
+const { createList } = Melon.dotnet;
+const myList = createList([1, 2, 3]);
+myList.add(4);
+
+console.log(myList); //[1, 2, 3, 4]
 ```
 
 ## 📚 threading
