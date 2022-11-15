@@ -3,7 +3,7 @@
 
 ![Sem título](https://user-images.githubusercontent.com/70824102/194434759-646fee98-239a-4bd7-ab07-4f2f7c75f03f.png)
 
-Current version: [v2.6.2](https://github.com/MelonRuntime/Melon/releases/tag/v2.6.2)
+Current version: [v2.6.4](https://github.com/MelonRuntime/Melon/releases/tag/v2.6.4)
 
 </div>
 
