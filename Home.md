@@ -3,7 +3,7 @@
 
 ![Sem título](https://user-images.githubusercontent.com/70824102/194434759-646fee98-239a-4bd7-ab07-4f2f7c75f03f.png)
 
-Current version: [v2.6.4](https://github.com/MelonRuntime/Melon/releases/tag/v2.6.4)
+Current version: [v2.6.4](https://github.com/MelonRuntime/Melon/releases/tag/v2.7.0)
 
 </div>
 
@@ -23,6 +23,7 @@ npm install melon-runtime -g -f
 ## 💻 Commands
 
 > Use the flag `--ignore-update` to ignore the auto updater
+> Use the flag `--help` to get global help or local information about a command
 
 **Executing the REPL**
 ```ts
