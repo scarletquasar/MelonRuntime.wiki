@@ -32,8 +32,9 @@ npx melon
 
 **Creating a new project**
 ```ts
-npx melon new [javascript or typescript]
+npx melon new [path?] [type?]
 ```
+> Type can be "javascript" manually, otherwise will be redirected to "typescript"
 
 **Loading a bundle\***
 ```ts
