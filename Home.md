@@ -1,7 +1,7 @@
 <br>
 <div align="center">
 
-![Sem título](https://user-images.githubusercontent.com/70824102/194434759-646fee98-239a-4bd7-ab07-4f2f7c75f03f.png)
+# Melon Runtime
 
 Current version: [v2.7.6](https://github.com/MelonRuntime/Melon/releases/tag/v2.7.6)
 
