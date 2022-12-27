@@ -1,7 +1,7 @@
 <br>
 <div align="center">
 
-# Melon Runtime
+# 🍈 Melon Runtime
 
 Current version: [v2.7.6](https://github.com/MelonRuntime/Melon/releases/tag/v2.7.6)
 
