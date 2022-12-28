@@ -19,12 +19,12 @@
 > - [ASP.NET 6+](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
 > - [Node.js](https://nodejs.org/en/)
 
-**Via NPM**
-
-```ts
-npm install melon-runtime -g -f
-```
-
+> 🚀 **Installing**
+>
+> Melon can easily be installed with the command below:
+> ```
+> npm install melon-runtime -g
+> ```
 ## 💻 Commands
 
 > Use the flag `--ignore-update` to ignore the auto updater
