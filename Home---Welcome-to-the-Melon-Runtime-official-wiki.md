@@ -25,45 +25,11 @@
 > ```
 > npm install melon-runtime -g
 > ```
-## 💻 Commands
 
-> Use the flag `--ignore-update` to ignore the auto updater
-> Use the flag `--help` to get global help or local information about a command
-
-**Executing the REPL**
-```ts
-npx melon
-```
-
-**Creating a new project**
-```ts
-npx melon new [path?] [type?]
-```
-> Type can be "javascript" manually, otherwise will be redirected to "typescript"
-
-**Loading a bundle\***
-```ts
-npx melon load [path]
-```
-
-> \* = Bundle is the build output of a Melon project or a standalone JavaScript file. Melon doesn't support module loading.
-
-## 🔰 Project Commands
-
-**Run a project in development mode**
-```ts
-npm run dev
-```
-
-**Build a project to production**
-```ts
-npm run build
-```
-
-**Execute a project build output**
-```ts
-npm run go
-```
+> 💻 **Getting help**
+>
+> Use the flag `--ignore-update` to ignore the update checker and boost the cold start time. <br>
+> Use `melon --help` or `melon [command] --help` to get specific help about Melon usage.
 
 ## ⚙ Using .env files
 
