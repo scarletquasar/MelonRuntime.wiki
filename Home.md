@@ -5,14 +5,19 @@
 
 </div>
 
-> Welcome to the official Melon Runtime wiki, here you can find updated information about the runtime like **installation**, **basic usage**, **project development** and **best pratices**. New suggestions can be made in the issues channel of that repository. Every information in that wiki reflects to the last viable implementation.
+> Welcome to the official Melon Runtime wiki, here you can find updated information about the runtime like **installation**, **basic usage**, **project development** and **best pratices**. New suggestions can be made in the issues channel of that repository. Every information in that wiki reflects the last viable implementation.
 
 ## 🗂 Installation
 
-**Requirements**
+> ✨ **Information**
+>
+> Currently, the latest Melon package works on top of **npm**, meaning that Melon can be easily executed in any environment with a simple `npm install` since node.js is also installed (or another compatible implementation of npm).
 
-- ASP.NET 6 or **compatible higher**. Check the [official site](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
-- Node.js 16.17.0 or **compatible higher**. Check the [official site](https://nodejs.org/en/).
+> 💿 **Requirements**
+>
+> In the list below, there are the required installations to run Melon locally
+> - [ASP.NET 6+](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+> - [Node.js](https://nodejs.org/en/)
 
 **Via NPM**
 
