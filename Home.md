@@ -1,11 +1,11 @@
 <br>
 <div align="center">
 
-# 🍈 Melon Runtime
-
-Current version: [v2.7.6](https://github.com/MelonRuntime/Melon/releases/tag/v2.7.6)
+# 🍈 Melon Runtime [![npm downloads](https://badgen.net/npm/dm/melon-runtime)](https://www.npmjs.com/package/melon-runtime) [![license](https://badgen.net/github/license/MelonRuntime/Melon)](#)
 
 </div>
+
+> Welcome to the official Melon Runtime wiki, here you can find updated information about the runtime like **installation**, **basic usage**, **project development** and **best pratices**. New suggestions can be made in the issues channel of that repository. Every information in that wiki reflects to the last viable implementation.
 
 ## 🗂 Installation
 
